@@ -1,9 +1,2 @@
 # One chess.com username per line. Lines starting with # are ignored.
-rakitic2010
-tactic
 bubeliang
-speed
-worriedegg
-10seconds3kchallengepls
-ant_chess_2019
-fl0w-st4te
